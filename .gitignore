@@ -1,0 +1,5 @@
+# Segredos e configuração local: nunca no Git
+.env
+.env.*
+!.env.example
+.dev.vars
